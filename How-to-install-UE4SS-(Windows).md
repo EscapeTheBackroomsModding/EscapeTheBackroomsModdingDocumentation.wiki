@@ -1,0 +1,49 @@
+# 🎮 What is UE4SS
+As described by their [Github](https://github.com/UE4SS-RE/RE-UE4SS), its a "Lua scripting system platform, C++ Modding API, SDK generator, blueprint mod loader, live property editor and other dumping utilities for UE4/5 games." If this don't make sense, it allows modders to inject code into Unreal Engine 4 games like Escape the Backrooms and these make the mods you play!
+
+## 📦 Downloads
+- Download Escape the Backrooms on [Steam](https://store.steampowered.com/app/1943950/Escape_the_Backrooms/)
+- From the UE4SS [Github](https://github.com/UE4SS-RE/RE-UE4SS/releases/) download the `UE4SS_Xinput_v2.5.2.zip` zip file
+- In our offical [Discord](https://discord.gg/etbmodding) download some mods from the `🎨｜mod-downloads` channel
+
+## ⚙️ Setting Up UE4SS
+- Open Steam and navigate over to Escape the Backrooms
+- Click on the gear icon and navigate to `Manage > Properties... > Installed Files > Browse...` this will open your file explorer
+- Navigate over to `EscapeTheBackrooms > Binaries > Win64`
+- Unzip the `UE4SS_Xinput_v2.5.2.zip` zip file and enter it
+- Move the contents of the `UE4SS_Xinput_v2.5.2.zip` zip file into the `Win64` folder
+- Open the `UE4SS-settings.ini` file and navigate to the debug section,set `GuiConsoleVisible` to `1`, and `ConsoleEnabled` to `1` 
+- Open the `Mods` folder and open `Mods.txt` and set `BPModLoaderMod` to `1`
+
+## 🖥️ Installing Different Mods
+Unlike other traditional mods for different games like Minecraft, UE4SS has many types of mods and they are installed in different places. You can find your mod type in `🎨｜mod-downloads` under the tags of the post or in the description of the post.
+
+### 🧠 Logic Mods
+- Navigate to `EscapeTheBackrooms > Content > Paks > LogicMods` if the folder is not there create it
+- Paste your `LogicMod.pa`k file in 
+- Start your game and click on the `UE4SS Dubugging Tools (OpenGL 3)` popup and on the `BP Mods` tab check if your mod is loaded
+- If the mod is configured correctly it should contain information under the mod tab and maybe the buttons it uses
+- Read the mod post in `🎨｜mod-downloads` for further instructions 
+
+### 🦾 Core Mods
+- Navigate to `EscapeTheBackrooms > Content > CoreMods` if the folder is not there create it
+- Paste your `CoreModName.dll` file in 
+- Start your game and click on the `UE4SS Dubugging Tools (OpenGL 3)` popup and check in the console if the mod loaded
+- Read the mod post in `🎨｜mod-downloads` for further instructions
+
+### 📦 Installing Patch Paks (Custom Mod Loaders)
+- Navigate to `EscapeTheBackrooms > Content > Paks > ~mods` if the folder is not there create it
+- Paste your `ModName_P.pak` file in 
+- Start your game and check it the mod worked. There’s no drop-down in the menu to check if they worked so these are not supported but you don’t need the UE4SS mod loader for these mods
+- Read the mod post in `🎨｜mod-downloads` for further instructions
+
+## 📹 Video Installation Guide
+A video by `mythical_alt` on the Discord shows how to install the UE4SS mod loader
+
+https://github.com/EscapeTheBackroomsModding/EscapeTheBackroomsModdingDocumentation/assets/85449670/cd9790d0-033a-4041-b3e2-b0d1069d8ba6
+
+## 📋 Credits
+Here's a few people who made this guide and modding for Escape the Backrooms possible
+- Giuca002: Writing this guide
+- Mythical: Filming the video and additional help
+- Contributors of UE4SS: Their GitHub is [here](https://github.com/UE4SS-RE/RE-UE4SS)
