@@ -4,7 +4,7 @@ As described by their [Github](https://github.com/UE4SS-RE/RE-UE4SS), its a "Lua
 ## 📦 Downloads
 - Download Escape the Backrooms on [Steam](https://store.steampowered.com/app/1943950/Escape_the_Backrooms/)
 - From the UE4SS [Github](https://github.com/UE4SS-RE/RE-UE4SS/releases/) download the `UE4SS_Xinput_v2.5.2.zip` zip file
-- In our offical [Discord](https://discord.gg/etbmodding) download some mods from the `🎨｜mod-downloads` channel
+- In our official [Discord](https://discord.gg/etbmodding) download some mods from the `🎨｜mod-downloads` channel
 
 ## ⚙️ Setting Up UE4SS
 - Open Steam and navigate over to Escape the Backrooms
