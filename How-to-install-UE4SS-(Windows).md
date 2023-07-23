@@ -25,19 +25,25 @@ Unlike other traditional mods for different games like Minecraft, UE4SS has many
 - If the mod is configured correctly it should contain information under the mod tab and maybe the buttons it uses
 - Read the mod post in `🎨｜mod-downloads` for further instructions 
 
-### 🦾 Core Mods
-- Navigate to `EscapeTheBackrooms > Content > CoreMods` if the folder is not there create it
-- Paste your `CoreModName.dll` file in 
+### 🦾 DLL Mods (C++)
+- Navigate to `EscapeTheBackrooms > Binaries > Win64 > Mods` if the folder is not there restart the guide
+- Paste your mod folder `DLLModFolder` into the `Mods` folder (you might need to unzip it), this will contain a folder named `dlls` with the mod's `main.dll` in it. There's other example mods in the folder that show how its done too 
 - Start your game and click on the `UE4SS Dubugging Tools (OpenGL 3)` popup and check in the console if the mod loaded
 - Read the mod post in `🎨｜mod-downloads` for further instructions
 
-### 📦 Installing Patch Paks (Custom Mod Loaders)
+### 📜 Lua Mods 
+- Navigate to `EscapeTheBackrooms > Binaries > Win64 > Mods` if the folder is not there restart the guide
+- Paste your mod folder `LuaModFolder` into the `Mods` folder (you might need to unzip it), this will contain a folder named `Scripts` with the mod's `main.lua` in it. There's other example mods in the folder that show how its done too
+- Start your game and click on the `UE4SS Dubugging Tools (OpenGL 3)` popup and check in the console if the mod loaded
+- Read the mod post in `🎨｜mod-downloads` for further instructions
+
+### 📦 Installing Patch Paks (Texture Replacement Mods)
 - Navigate to `EscapeTheBackrooms > Content > Paks > ~mods` if the folder is not there create it
 - Paste your `ModName_P.pak` file in 
 - Start your game and check it the mod worked. There’s no drop-down in the menu to check if they worked so these are not supported but you don’t need the UE4SS mod loader for these mods
 - Read the mod post in `🎨｜mod-downloads` for further instructions
 
-## 📹 Video Installation Guide
+## ☕ Video Installation Guide
 A video by `mythical_alt` on the Discord shows how to install the UE4SS mod loader
 
 https://github.com/EscapeTheBackroomsModding/EscapeTheBackroomsModdingDocumentation/assets/85449670/cd9790d0-033a-4041-b3e2-b0d1069d8ba6
