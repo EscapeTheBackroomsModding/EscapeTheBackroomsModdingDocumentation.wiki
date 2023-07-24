@@ -36,14 +36,14 @@ Unlike other traditional mods for different games like Minecraft, UE4SS has many
 ### 🦾 DLL Mods (C++)
 - Navigate to `EscapeTheBackrooms > Binaries > Win64 > Mods` if the folder is not there restart the guide
 - Paste your mod folder `DLLModFolder` into the `Mods` folder (you might need to unzip it), this will contain a folder named `dlls` with the mod's `main.dll` in it. There's other example mods in the folder that show how its done too 
-- In the `mods.txt` add `DLLModFolder = 1` on its own line. Or whatever the mod name is
+- In the `mods.txt` add `DLLModFolder = 1` on its own line. Change `DLLModFolder` to the name of the mod folder
 - Start your game and click on the `UE4SS Dubugging Tools (OpenGL 3)` popup and check in the console if the mod loaded
 - Read the mod post in `🎨｜mod-downloads` for further instructions
 
 ### 📜 Lua Mods 
 - Navigate to `EscapeTheBackrooms > Binaries > Win64 > Mods` if the folder is not there restart the guide
 - Paste your mod folder `LuaModFolder` into the `Mods` folder (you might need to unzip it), this will contain a folder named `Scripts` with the mod's `main.lua` in it. There's other example mods in the folder that show how its done too
-- In the `mods.txt` add `LuaModFolder = 1` on its own line. Or whatever the mod name is
+- In the `mods.txt` add `LuaModFolder = 1` on its own line. Change `LuaModFolder` to the name of the mod folder
 - Start your game and click on the `UE4SS Dubugging Tools (OpenGL 3)` popup and check in the console if the mod loaded
 - Read the mod post in `🎨｜mod-downloads` for further instructions
 
