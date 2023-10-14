@@ -4,7 +4,7 @@ As described by their [Github](https://github.com/UE4SS-RE/RE-UE4SS), its a "Lua
 ## 📦 Downloads
 - Download Escape the Backrooms on [Steam](https://store.steampowered.com/app/1943950/Escape_the_Backrooms/)
 - From the UE4SS [Github](https://github.com/UE4SS-RE/RE-UE4SS/releases/) download the `UE4SS_Xinput_v2.5.2.zip` zip file
-- In our official [Discord](https://discord.gg/etbmodding) download some mods from the `🎨｜mod-downloads` channel
+- In our official [Discord](https://discord.gg/UyeNM24tck) download some mods from the `🎨｜mod-downloads` channel
 - Download [GE Proton](https://github.com/GloriousEggroll/proton-ge-custom) or use [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt/releases/tag/v2.8.1) that has a great GUI to do it fast
 - Download [Protontricks](https://github.com/Matoking/protontricks) on the GitHub or on [Flathub](https://flathub.org/apps/com.github.Matoking.protontricks)
 
