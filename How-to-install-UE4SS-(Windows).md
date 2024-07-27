@@ -10,8 +10,8 @@ As described by their [Github](https://github.com/UE4SS-RE/RE-UE4SS), its a "Lua
 1. Open Steam and navigate over to Escape the Backrooms
 2. Click on the gear icon and navigate to `Manage > Properties... > Installed Files > Browse...` this will open your file explorer
 3. Navigate over to `EscapeTheBackrooms > Binaries > Win64`
-4. Unzip the `UE4SS_Xinput_v2.5.2.zip` zip file and enter it
-5. Move the contents of the `UE4SS_Xinput_v2.5.2.zip` zip file into the `Win64` folder
+4. Unzip the `UE4SS_Xinput_v2.5.2.zip` or `UE4SS_v3.0.1.zip` zip file and enter it
+5. Move the contents of the `UE4SS_Xinput_v2.5.2.zip` or `UE4SS_v3.0.1.zip` zip file into the `Win64` folder
 6. Open the `UE4SS-settings.ini` file and navigate to the debug section,set `GuiConsoleVisible` to `1`, and `ConsoleEnabled` to `1` 
 7. Open the `Mods` folder and open `Mods.txt` and set `BPModLoaderMod` to `1`
 
