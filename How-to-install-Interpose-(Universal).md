@@ -4,10 +4,10 @@ It comes with a suite of utilities to help facilitate the creation of mods and u
 
 ## 📦 Downloads
 - Download Escape the Backrooms on [Steam](https://store.steampowered.com/app/1943950/Escape_the_Backrooms/)
-- From the Interpose [Nexus Mods](https://github.com/UE4SS-RE/RE-UE4SS/releases/) page download the `Interpose-7-1-2-1695408635.zip` zip file (zip folder name might change as the mod updates)
+- From the Interpose [Nexus Mods](https://www.nexusmods.com/escapethebackrooms/mods/7) page download the `Interpose-7-1-3-1713567933.zip` zip file (zip folder name might change as the mod updates)
 - In our official [Discord](https://discord.gg/UyeNM24tck) download some mods from the `🎨｜mod-downloads` channel
 
-## ⚙️ Setting Up UE4SS
+## ⚙️ Setting Up Interpose
 1. Open Steam and navigate over to Escape the Backrooms
 2. Click on the gear icon and navigate to `Manage > Properties... > Installed Files > Browse...` this will open your file explorer
 3. Navigate over to `EscapeTheBackrooms > Content > Paks`
@@ -16,9 +16,9 @@ It comes with a suite of utilities to help facilitate the creation of mods and u
 6. Create a folder named `LogicMods` inside the `Paks` folder
 
 ## 🖥️ Installing Different Mods
-Unlike other traditional mods for different games like Minecraft, Interpose has many types of mods and they are installed in different places. You can find your mod type in `🎨｜mod-downloads` under the tags of the post or in the description of the post. Please note that DLL mods may not work currently as they have not been tested.
+Unlike other traditional mods for different games like Minecraft, Interpose has many types of mods and they are installed in different places. You can find your mod type in `🎨｜mod-downloads` under the tags of the post or in the description of the post.
 
-### 🧠 Logic Mods
+### 🧠 Interpose Mods
 1. Navigate to `EscapeTheBackrooms > Content > Paks > LogicMods` if the folder is not there create it
 2. Paste your `LogicMod.pak` file in 
 3. Start your game and press `F1` to open the Interpose mod menu and check if the mod is listed in the menu
